@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+<title id="title">Moss technical test</title>
+<desc id="desc">Distinct geometric icon for the Moss technical microtest.</desc>
+<rect width="1024" height="1024" fill="#17291f"/>
+<rect x="40" y="40" width="944" height="944" rx="32" fill="none" stroke="#72b46a" stroke-opacity=".3" stroke-width="2"/>
+<g fill="#72b46a"><rect x="276" y="174" width="472" height="472" rx="112"/></g>
+<text x="512" y="820" text-anchor="middle" font-family="Arial" font-size="76" font-weight="700" fill="#ffffff">Moss</text>
+<text x="512" y="901" text-anchor="middle" font-family="Arial" font-size="27" letter-spacing="5" fill="#72b46a">TECHNICAL TEST</text>
+</svg>
