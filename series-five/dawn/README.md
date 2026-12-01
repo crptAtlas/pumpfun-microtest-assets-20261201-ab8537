@@ -2,11 +2,11 @@
 
 ![Dawn technical test](./icon.png)
 
-Dawn is a technical microtest of token creation, monitoring, and exit handling. Tests the first external buy exit trigger with a two-minute fallback. No utility or return is promised.
+Dawn is a technical microtest of token creation, monitoring, and exit handling. Tests the first external buy exit trigger with a five-minute fallback. No utility or return is promised.
 
 ## Test purpose
 
-Tests the first external buy exit trigger with a two-minute fallback. This first-party project page documents the intended test configuration. It is not evidence that a token has been launched or that any test has passed.
+Tests the first external buy exit trigger with a five-minute fallback. This first-party project page documents the intended test configuration. It is not evidence that a token has been launched or that any test has passed.
 
 The test budget is capped at 0.035 SOL including costs. Execution requires separate owner authorization and successful readiness checks. Following an exit, monitoring continues for a two-minute buyer observation window.
 
