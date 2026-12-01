@@ -1,0 +1,11 @@
+{
+  "name": "Willow",
+  "symbol": "WILLOW",
+  "description": "Willow is a technical microtest of token creation, monitoring, and exit handling. Tests a timed exit with a thirty-second holding window. No utility or return is promised.",
+  "image": "https://raw.githubusercontent.com/crptAtlas/pumpfun-microtest-assets-20261201-ab8537/db83f7a7f40ac9fb2ae4a6e739e53a222c192875/series-five/willow/icon.png",
+  "website": "https://github.com/crptAtlas/pumpfun-microtest-assets-20261201-ab8537/blob/db83f7a7f40ac9fb2ae4a6e739e53a222c192875/series-five/willow/README.md",
+  "twitter": "https://x.com/Ethan_makesAI/status/2127693989222707309",
+  "extra": {
+    "technical_test": true
+  }
+}

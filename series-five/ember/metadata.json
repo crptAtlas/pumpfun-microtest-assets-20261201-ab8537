@@ -1,0 +1,10 @@
+{
+  "name": "Ember",
+  "symbol": "EMBER",
+  "description": "Ember is a technical microtest of token creation, monitoring, and exit handling. Tests the normal exit plan with a seventy-second cap. No utility or return is promised.",
+  "image": "https://raw.githubusercontent.com/crptAtlas/pumpfun-microtest-assets-20261201-ab8537/db83f7a7f40ac9fb2ae4a6e739e53a222c192875/series-five/ember/icon.png",
+  "website": "https://github.com/crptAtlas/pumpfun-microtest-assets-20261201-ab8537/blob/db83f7a7f40ac9fb2ae4a6e739e53a222c192875/series-five/ember/README.md",
+  "extra": {
+    "technical_test": true
+  }
+}
