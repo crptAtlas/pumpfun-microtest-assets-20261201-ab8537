@@ -1,0 +1,8 @@
+{
+  "name": "Pebble Circuit Test",
+  "symbol": "PBLT01",
+  "description": "Technical microtest of atomic token creation, four wallet buys and a bundled exit. No promises or roadmap.",
+  "image": "https://raw.githubusercontent.com/crptAtlas/pumpfun-microtest-assets-20261201-ab8537/main/pebble.png",
+  "showName": true,
+  "createdOn": "https://pump.fun"
+}
