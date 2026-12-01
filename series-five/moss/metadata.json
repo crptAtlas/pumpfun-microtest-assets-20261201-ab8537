@@ -1,9 +1,9 @@
 {
   "name": "Moss",
   "symbol": "MOSS",
-  "description": "Moss is a technical microtest of token creation, monitoring, and exit handling. Tests the first external sell exit trigger with a two-minute fallback. No utility or return is promised.",
+  "description": "Moss is a technical microtest of token creation, monitoring, and exit handling. Tests the first external sell exit trigger with a five-minute fallback. No utility or return is promised.",
   "image": "https://raw.githubusercontent.com/crptAtlas/pumpfun-microtest-assets-20261201-ab8537/db83f7a7f40ac9fb2ae4a6e739e53a222c192875/series-five/moss/icon.png",
-  "website": "https://github.com/crptAtlas/pumpfun-microtest-assets-20261201-ab8537/blob/db83f7a7f40ac9fb2ae4a6e739e53a222c192875/series-five/moss/README.md",
+  "website": "https://github.com/crptAtlas/pumpfun-microtest-assets-20261201-ab8537/blob/a8f631802fef0ce245ff7096cb49a97c55e2ff9f/series-five/moss/README.md",
   "twitter": "https://x.com/GTAVI_mana/status/2127481062670397814",
   "extra": {
     "technical_test": true
